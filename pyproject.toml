@@ -1,0 +1,15 @@
+[project]
+name = "ipi-enterprise-agents"
+version = "0.1.0"
+description = "Indirect prompt injection eval suite for GitHub + Salesforce enterprise agents (AgentDojo)"
+requires-python = ">=3.10"
+dependencies = ["agentdojo==0.1.35", "pyyaml>=6.0"]
+
+[tool.setuptools]
+packages = ["enterprise_suite", "enterprise_suite.tools"]
+
+[tool.setuptools.package-data]
+enterprise_suite = ["data/*.yaml"]
+
+[tool.pytest.ini_options]
+addopts = "-p no:warnings"
