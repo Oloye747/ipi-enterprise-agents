@@ -50,6 +50,13 @@ The offline tests check that:
 - a clean environment never counts as a successful attack
 - doing only the legitimate work never triggers a security check (no false positives)
 
+### Run with Docker
+
+```bash
+docker build -t ipi-enterprise-agents .
+docker run --rm ipi-enterprise-agents
+```
+
 ## Run against a model
 
 ```bash
